@@ -1,0 +1,699 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Amaro Law Firm | Houston Personal Injury Attorneys — Free Case Review</title>
+<meta name="description" content="Amaro Law Firm represents injured Houstonians in serious accident, injury, and wrongful-death cases. Decades of trial experience. No fee unless we win. Free case review — call (713) 999-4674.">
+<meta property="og:title" content="Amaro Law Firm | Houston Personal Injury Attorneys">
+<meta property="og:description" content="Houston injury lawyers. 3,356 five-star Google reviews. Free, confidential case review available 24/7.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0d1f3c;
+    --navy-2:#15294d;
+    --navy-deep:#08152d;
+    --gold:#b8924c;
+    --gold-2:#c8a25b;
+    --gold-soft:#e0c594;
+    --cream:#f5efe2;
+    --cream-2:#fbf7ef;
+    --paper:#ffffff;
+    --ink:#0b1426;
+    --muted:#5a6480;
+    --line:rgba(13,31,60,.10);
+    --shadow:0 30px 60px -30px rgba(8,21,45,.35);
+    --shadow-soft:0 14px 30px -18px rgba(8,21,45,.22);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--cream-2);color:var(--ink);font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+  button{font-family:inherit}
+  .serif{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;letter-spacing:-.005em}
+  .wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+  .eyebrow{font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:600;display:inline-block}
+
+  /* Reveal animation removed — content always visible to avoid IntersectionObserver capture bugs */
+  .reveal{opacity:1;transform:none}
+  .reveal.in{opacity:1;transform:none}
+
+  /* === Top utility bar === */
+  .util{background:var(--navy-deep);color:#cfd6e6;font-size:.82rem}
+  .util .wrap{display:flex;justify-content:space-between;align-items:center;padding:10px 28px;flex-wrap:wrap;gap:10px}
+  .util .left{display:flex;gap:22px;align-items:center}
+  .util .left span{display:flex;align-items:center;gap:7px}
+  .util .right{display:flex;gap:18px;align-items:center}
+  .util .stars{color:var(--gold-soft)}
+  .dot{width:6px;height:6px;border-radius:50%;background:#3ad17f;box-shadow:0 0 0 4px rgba(58,209,127,.18)}
+
+  /* === Header === */
+  header.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:saturate(160%) blur(10px);border-bottom:1px solid var(--line)}
+  .nav-row{display:flex;align-items:center;justify-content:space-between;padding:18px 0;gap:24px}
+  .logo{display:flex;align-items:center;gap:14px;flex-shrink:0}
+  .logo-mark{width:46px;height:46px;border-radius:4px;background:linear-gradient(160deg,var(--navy) 0%,var(--navy-2) 100%);display:flex;align-items:center;justify-content:center;color:var(--gold-soft);font-family:'Cormorant Garamond',serif;font-weight:700;font-size:1.5rem;letter-spacing:-.02em}
+  .logo-text{display:flex;flex-direction:column;line-height:1.05}
+  .logo-text .a{font-family:'Cormorant Garamond',serif;font-size:1.45rem;font-weight:700;color:var(--navy);letter-spacing:-.01em}
+  .logo-text .b{font-size:.66rem;letter-spacing:.24em;color:var(--muted);text-transform:uppercase;margin-top:3px}
+  nav ul{list-style:none;display:flex;gap:30px}
+  nav a{font-size:.93rem;font-weight:500;color:#1a2a4a;position:relative;transition:color .2s}
+  nav a:hover{color:var(--gold)}
+  .nav-cta{display:flex;align-items:center;gap:16px}
+  .phone-pill{display:flex;align-items:center;gap:10px;color:var(--navy);font-weight:600}
+  .phone-pill .ic{width:34px;height:34px;border-radius:50%;background:var(--cream);display:flex;align-items:center;justify-content:center;color:var(--gold)}
+  .phone-pill .lbl{font-size:.7rem;text-transform:uppercase;letter-spacing:.16em;color:var(--muted);font-weight:600;line-height:1}
+  .phone-pill .num{font-family:'Cormorant Garamond',serif;font-size:1.25rem;font-weight:700;letter-spacing:.01em;display:block;margin-top:2px}
+  .btn{display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border-radius:3px;font-weight:600;font-size:.92rem;letter-spacing:.02em;transition:transform .25s ease, background .25s ease, box-shadow .25s ease;cursor:pointer;border:0;white-space:nowrap}
+  .btn-primary{background:var(--navy);color:#fff;box-shadow:0 10px 26px -12px rgba(13,31,60,.55)}
+  .btn-primary:hover{background:var(--navy-2);transform:translateY(-1px)}
+  .btn-gold{background:var(--gold);color:#fff}
+  .btn-gold:hover{background:#a07f3e;transform:translateY(-1px)}
+  .btn-ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.4)}
+  .btn-ghost:hover{background:rgba(255,255,255,.08)}
+
+  /* === Hero === */
+  .hero{position:relative;background:var(--navy-deep);color:#fff;overflow:hidden}
+  .hero::before{content:"";position:absolute;inset:0;background:
+    radial-gradient(1100px 600px at 85% 30%, rgba(200,162,91,.14), transparent 60%),
+    linear-gradient(180deg, rgba(8,21,45,.35) 0%, rgba(8,21,45,.7) 100%);
+    z-index:2;pointer-events:none}
+  .hero-grid{position:relative;z-index:3;display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center;padding:90px 0 110px}
+  .hero h1{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:clamp(2.3rem,4.8vw,4.2rem);line-height:1.05;letter-spacing:-.015em;margin:18px 0 22px}
+  .hero h1 em{font-style:italic;color:var(--gold-soft);font-weight:500}
+  .hero p.lede{font-size:1.08rem;color:#d6dce9;max-width:540px;margin-bottom:34px;line-height:1.65}
+  .hero-ctas{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:42px}
+  .hero-trust{display:flex;gap:36px;flex-wrap:wrap;padding-top:30px;border-top:1px solid rgba(255,255,255,.13)}
+  .hero-trust .t{display:flex;flex-direction:column;gap:4px}
+  .hero-trust .n{font-family:'Cormorant Garamond',serif;font-size:2.2rem;font-weight:700;color:var(--gold-soft);line-height:1}
+  .hero-trust .l{font-size:.76rem;color:#a9b4cd;letter-spacing:.08em;text-transform:uppercase}
+
+  .hero-visual{position:relative;height:560px}
+  .hv-main{position:absolute;inset:0;border-radius:4px;overflow:hidden;box-shadow:var(--shadow);background:#1a253f}
+  .hv-main img{width:100%;height:100%;object-fit:cover;opacity:.95}
+  .hv-frame{position:absolute;inset:-14px;border:1px solid rgba(200,162,91,.36);border-radius:6px;pointer-events:none}
+  .hv-badge{position:absolute;left:-30px;bottom:46px;background:#fff;color:var(--navy);padding:18px 22px;border-radius:3px;box-shadow:0 24px 40px -20px rgba(0,0,0,.4);max-width:260px;z-index:4}
+  .hv-badge .stars{color:var(--gold);font-size:1.05rem;letter-spacing:.05em}
+  .hv-badge .big{font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-weight:700;margin-top:4px;display:flex;align-items:baseline;gap:8px}
+  .hv-badge .big small{font-family:'Inter',sans-serif;font-size:.7rem;color:var(--muted);font-weight:500;letter-spacing:.08em;text-transform:uppercase}
+  .hv-badge .src{font-size:.78rem;color:var(--muted);margin-top:4px}
+  .hv-floater{position:absolute;right:-20px;top:60px;background:var(--navy-2);color:#fff;border:1px solid rgba(200,162,91,.3);padding:18px 22px;border-radius:3px;max-width:230px;z-index:4;box-shadow:var(--shadow)}
+  .hv-floater .lbl{font-size:.7rem;letter-spacing:.2em;color:var(--gold-soft);text-transform:uppercase}
+  .hv-floater .txt{font-family:'Cormorant Garamond',serif;font-size:1.25rem;font-weight:600;margin-top:8px;line-height:1.3}
+
+  /* === Settlement strip === */
+  .strip{background:var(--navy);color:#fff;padding:46px 0;position:relative;overflow:hidden}
+  .strip::before{content:"";position:absolute;inset:0;background:radial-gradient(800px 300px at 20% 50%, rgba(200,162,91,.12), transparent 60%);pointer-events:none}
+  .strip .wrap{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:0;align-items:center}
+  .strip .cell{padding:0 28px;text-align:center;border-right:1px solid rgba(255,255,255,.12)}
+  .strip .cell:last-child{border-right:0}
+  .strip .num{font-family:'Cormorant Garamond',serif;font-size:2.6rem;font-weight:700;color:var(--gold-soft);line-height:1.05;letter-spacing:-.01em}
+  .strip .lbl{font-size:.76rem;letter-spacing:.16em;text-transform:uppercase;color:#a9b4cd;margin-top:8px}
+
+  /* === Practice areas === */
+  section.practice{padding:110px 0 40px;background:var(--cream-2)}
+  .section-head{text-align:center;max-width:760px;margin:0 auto 60px}
+  .section-head h2{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,3.6vw,3rem);font-weight:600;color:var(--navy);line-height:1.12;margin:14px 0 14px;letter-spacing:-.01em}
+  .section-head p{color:var(--muted);font-size:1.04rem;line-height:1.7}
+  .pa-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .pa-card{background:#fff;border:1px solid var(--line);border-radius:3px;padding:36px 30px 32px;transition:transform .3s ease, box-shadow .3s ease, border-color .3s ease;position:relative;overflow:hidden}
+  .pa-card::after{content:"";position:absolute;left:0;top:0;width:3px;height:0;background:var(--gold);transition:height .35s ease}
+  .pa-card:hover{transform:translateY(-4px);box-shadow:0 22px 40px -22px rgba(13,31,60,.2);border-color:var(--gold-soft)}
+  .pa-card:hover::after{height:100%}
+  .pa-icon{width:44px;height:44px;display:flex;align-items:center;justify-content:center;color:var(--gold);margin-bottom:18px}
+  .pa-card h3{font-family:'Cormorant Garamond',serif;font-size:1.55rem;font-weight:600;color:var(--navy);margin-bottom:10px;letter-spacing:-.005em}
+  .pa-card p{color:var(--muted);font-size:.94rem;line-height:1.65}
+  .pa-card .link{margin-top:18px;display:inline-flex;align-items:center;gap:8px;color:var(--navy);font-weight:600;font-size:.86rem;letter-spacing:.04em;text-transform:uppercase}
+  .pa-card .link::after{content:"→";color:var(--gold);transition:transform .25s}
+  .pa-card:hover .link::after{transform:translateX(4px)}
+
+  /* === Attorney / Founder section === */
+  section.founder{padding:110px 0;background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .founder-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:80px;align-items:center}
+  .founder-img{position:relative;height:560px;border-radius:3px;overflow:hidden;box-shadow:var(--shadow)}
+  .founder-img img{width:100%;height:100%;object-fit:cover}
+  .founder-img .credentials{position:absolute;left:24px;right:24px;bottom:24px;background:rgba(8,21,45,.94);color:#fff;padding:22px 26px;border-radius:3px;border-left:3px solid var(--gold)}
+  .founder-img .credentials .name{font-family:'Cormorant Garamond',serif;font-size:1.45rem;font-weight:700;letter-spacing:-.01em}
+  .founder-img .credentials .role{font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-soft);margin-top:4px;font-weight:600}
+  .founder-img .credentials .bar{font-size:.84rem;color:#c5cce0;margin-top:12px;line-height:1.5}
+  .founder-copy h2{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,3.4vw,2.9rem);color:var(--navy);font-weight:600;line-height:1.14;margin:14px 0 24px;letter-spacing:-.01em}
+  .founder-copy p{color:var(--muted);font-size:1.04rem;line-height:1.7;margin-bottom:18px;max-width:520px}
+  .founder-copy .pull{font-family:'Cormorant Garamond',serif;font-size:1.4rem;color:var(--navy);font-style:italic;border-left:3px solid var(--gold);padding-left:22px;margin:28px 0;line-height:1.4;font-weight:500}
+  .badges{display:flex;gap:18px;flex-wrap:wrap;margin-top:28px;padding-top:28px;border-top:1px solid var(--line)}
+  .badge{display:flex;flex-direction:column;gap:4px}
+  .badge .b-num{font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-weight:700;color:var(--navy);line-height:1}
+  .badge .b-lbl{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600}
+
+  /* === Process === */
+  section.process{padding:110px 0;background:var(--cream)}
+  .process-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:80px;align-items:center}
+  .process-img{position:relative;height:540px;border-radius:3px;overflow:hidden;box-shadow:var(--shadow)}
+  .process-img img{width:100%;height:100%;object-fit:cover}
+  .process-img .quote{position:absolute;left:24px;right:24px;bottom:24px;background:var(--navy);color:#fff;padding:24px 28px;border-radius:3px;border-left:3px solid var(--gold)}
+  .process-img .quote .q{font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-style:italic;line-height:1.4;font-weight:500}
+  .process-img .quote .a{font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-soft);margin-top:10px;font-weight:600}
+  .process h2{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,3.4vw,2.9rem);color:var(--navy);font-weight:600;line-height:1.14;margin:14px 0 24px;letter-spacing:-.01em}
+  .process p.intro{color:var(--muted);font-size:1.04rem;margin-bottom:36px;max-width:520px;line-height:1.7}
+  .steps{display:flex;flex-direction:column;gap:22px}
+  .step{display:flex;gap:22px;align-items:flex-start}
+  .step .nrm{flex-shrink:0;width:48px;height:48px;border-radius:50%;background:#fff;color:var(--navy);font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-weight:700;display:flex;align-items:center;justify-content:center;border:1px solid var(--gold-soft)}
+  .step h4{font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-weight:600;color:var(--navy);margin-bottom:4px;letter-spacing:-.005em}
+  .step p{color:var(--muted);font-size:.95rem;line-height:1.6}
+
+  /* === Testimonials === */
+  section.testi{padding:110px 0;background:var(--cream-2)}
+  .testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:50px}
+  .testi-card{background:#fff;border:1px solid var(--line);padding:36px 30px 30px;border-radius:3px;display:flex;flex-direction:column;gap:16px;position:relative;box-shadow:var(--shadow-soft)}
+  .testi-card::before{content:"\201C";position:absolute;top:-20px;left:24px;font-family:'Cormorant Garamond',serif;font-size:5rem;color:var(--gold);line-height:1;font-weight:700}
+  .testi-card .stars{color:var(--gold);font-size:1rem;letter-spacing:.1em}
+  .testi-card .q{font-family:'Cormorant Garamond',serif;font-size:1.18rem;color:var(--ink);line-height:1.45;font-weight:500}
+  .testi-card .by{display:flex;align-items:center;gap:12px;margin-top:auto;padding-top:14px;border-top:1px solid var(--line)}
+  .testi-card .av{width:40px;height:40px;border-radius:50%;background:var(--navy);color:var(--gold-soft);display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-weight:700;flex-shrink:0}
+  .testi-card .ny .n{font-weight:600;color:var(--navy);font-size:.92rem}
+  .testi-card .ny .y{font-size:.78rem;color:var(--muted)}
+
+  .review-chip{display:inline-flex;align-items:center;gap:14px;background:#fff;border:1px solid var(--line);padding:14px 22px;border-radius:60px;box-shadow:var(--shadow-soft);margin-bottom:18px}
+  .review-chip .g{font-weight:700;color:#4285f4;font-family:'Cormorant Garamond',serif;font-size:1.15rem}
+  .review-chip .stars{color:var(--gold)}
+  .review-chip .rev{font-size:.86rem;color:var(--muted)}
+  .review-chip .rev b{color:var(--navy)}
+
+  /* === Final CTA === */
+  section.cta{background:var(--navy-deep);color:#fff;padding:110px 0;position:relative;overflow:hidden}
+  section.cta::before{content:"";position:absolute;inset:0;background:
+    radial-gradient(900px 400px at 80% 40%, rgba(200,162,91,.12), transparent 60%),
+    radial-gradient(700px 400px at 10% 100%, rgba(200,162,91,.06), transparent 60%);pointer-events:none}
+  .cta-grid{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+  .cta h2{font-family:'Cormorant Garamond',serif;font-size:clamp(2.2rem,4vw,3.4rem);font-weight:600;line-height:1.1;margin:14px 0 22px;letter-spacing:-.01em}
+  .cta h2 em{color:var(--gold-soft);font-style:italic;font-weight:500}
+  .cta p{color:#bfcadf;font-size:1.04rem;max-width:480px;margin-bottom:36px;line-height:1.65}
+  .cta-stats{display:flex;flex-direction:column;gap:18px}
+  .cta-stats .row{display:flex;align-items:flex-start;gap:14px;padding-bottom:18px;border-bottom:1px solid rgba(255,255,255,.1)}
+  .cta-stats .row:last-child{border:0}
+  .cta-stats .ic{width:36px;height:36px;border-radius:50%;background:rgba(200,162,91,.15);color:var(--gold-soft);display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px}
+  .cta-stats .row b{color:#fff;display:block;margin-bottom:2px;font-weight:600}
+  .cta-stats .row span{color:#a9b4cd;font-size:.9rem;line-height:1.5}
+
+  .form-card{background:#fff;color:var(--ink);padding:40px 36px;border-radius:4px;box-shadow:var(--shadow);position:relative}
+  .form-card .ribbon{position:absolute;top:-14px;left:36px;background:var(--gold);color:#fff;padding:6px 14px;border-radius:3px;font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;font-weight:700}
+  .form-card h3{font-family:'Cormorant Garamond',serif;font-size:1.8rem;font-weight:600;color:var(--navy);margin:8px 0 6px;letter-spacing:-.005em}
+  .form-card .sub{color:var(--muted);font-size:.92rem;margin-bottom:24px}
+  .field{margin-bottom:14px}
+  .field label{display:block;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600;margin-bottom:6px}
+  .field input,.field textarea,.field select{width:100%;border:1px solid var(--line);background:#fbfaf6;padding:13px 14px;border-radius:3px;font-family:inherit;font-size:.95rem;color:var(--ink);transition:border-color .2s, background .2s}
+  .field input:focus,.field textarea:focus,.field select:focus{outline:0;border-color:var(--gold);background:#fff}
+  .field textarea{min-height:90px;resize:vertical}
+  .row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .form-card .btn{width:100%;justify-content:center;margin-top:8px;padding:16px}
+  .form-card .fine{font-size:.76rem;color:var(--muted);margin-top:14px;text-align:center;line-height:1.5}
+  .form-card .or{text-align:center;margin:18px 0;font-size:.78rem;color:var(--muted);letter-spacing:.12em;text-transform:uppercase;position:relative}
+  .form-card .or::before,.form-card .or::after{content:"";position:absolute;top:50%;width:38%;height:1px;background:var(--line)}
+  .form-card .or::before{left:0}.form-card .or::after{right:0}
+  .form-call{text-align:center}
+  .form-call .lbl{font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  .form-call .ph{font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:700;color:var(--navy);margin-top:4px;display:block}
+
+  /* === Footer === */
+  footer{background:#06112a;color:#a9b4cd;padding:70px 0 30px}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:50px;padding-bottom:50px;border-bottom:1px solid rgba(255,255,255,.08)}
+  footer h5{font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:#fff;font-weight:600;margin-bottom:18px;letter-spacing:.01em}
+  footer .col p,footer .col li{font-size:.9rem;line-height:1.75;color:#a9b4cd}
+  footer .col ul{list-style:none}
+  footer .col a:hover{color:var(--gold-soft)}
+  .foot-logo{display:flex;align-items:center;gap:12px;margin-bottom:18px}
+  .foot-logo .t{font-family:'Cormorant Garamond',serif;font-size:1.4rem;color:#fff;font-weight:700}
+  .foot-bottom{display:flex;justify-content:space-between;padding-top:24px;font-size:.82rem;color:#697695;flex-wrap:wrap;gap:14px}
+  .foot-bottom .disc{max-width:680px;line-height:1.6}
+
+  /* === Tablet === */
+  @media (max-width: 980px){
+    .wrap{padding:0 22px}
+    .hero-grid{grid-template-columns:1fr;gap:40px;padding:60px 0 70px}
+    .hero h1{font-size:2.4rem}
+    .hero-visual{height:380px}
+    .hv-floater{display:none}
+    .hv-badge{left:0;bottom:-20px;max-width:220px;padding:14px 18px}
+    .hv-badge .big{font-size:1.35rem}
+    .strip{padding:36px 0}
+    .strip .wrap{grid-template-columns:repeat(2,1fr);gap:28px 0}
+    .strip .cell{border-right:0;padding:14px 12px}
+    .strip .cell:nth-child(odd){border-right:1px solid rgba(255,255,255,.12)}
+    .strip .num{font-size:2.1rem}
+    .pa-grid,.testi-grid{grid-template-columns:1fr;gap:18px}
+    .founder-grid,.process-grid{grid-template-columns:1fr;gap:40px}
+    .founder-img,.process-img{height:420px}
+    .cta-grid{grid-template-columns:1fr;gap:40px}
+    .foot-grid{grid-template-columns:1fr 1fr;gap:30px}
+    nav{display:none}
+    .util .left span:nth-child(n+2){display:none}
+    .util .left{gap:14px}
+    section.practice,section.founder,section.process,section.testi,section.cta{padding:72px 0}
+    .section-head{margin-bottom:40px}
+  }
+
+  /* === Mobile === */
+  @media (max-width:560px){
+    .wrap{padding:0 18px}
+    .util .wrap{padding:8px 18px;font-size:.74rem}
+    .util .right{display:none}
+    .nav-row{padding:14px 0;gap:10px}
+    .logo-mark{width:40px;height:40px;font-size:1.25rem}
+    .logo-text .a{font-size:1.2rem}
+    .logo-text .b{font-size:.6rem;letter-spacing:.2em}
+    .nav-cta .phone-pill{display:none}
+    .nav-cta .btn{padding:10px 14px;font-size:.8rem}
+    .hero-grid{padding:48px 0 56px;gap:34px}
+    .hero h1{font-size:2rem;margin:14px 0 18px}
+    .hero p.lede{font-size:.98rem;margin-bottom:28px}
+    .hero-ctas{flex-direction:column;gap:10px;margin-bottom:32px}
+    .hero-ctas .btn{width:100%;justify-content:center}
+    .hero-trust{gap:24px;padding-top:24px}
+    .hero-trust .t{flex:1;min-width:90px}
+    .hero-trust .n{font-size:1.7rem}
+    .hero-trust .l{font-size:.7rem}
+    .hero-visual{height:300px}
+    .hv-badge{left:auto;right:0;bottom:-16px;max-width:190px;padding:12px 14px}
+    .hv-badge .big{font-size:1.2rem}
+    .hv-badge .src{font-size:.7rem}
+    .strip .wrap{grid-template-columns:1fr 1fr;gap:24px 0}
+    .strip .num{font-size:1.9rem}
+    .strip .lbl{font-size:.68rem}
+    section.practice{padding-top:80px}
+    .section-head{margin-bottom:32px}
+    .section-head h2{font-size:1.75rem}
+    .pa-card{padding:28px 22px}
+    .pa-card h3{font-size:1.35rem}
+    .founder-img,.process-img{height:340px}
+    .founder-img .credentials,.process-img .quote{left:18px;right:18px;bottom:18px;padding:18px 20px}
+    .founder-img .credentials .name{font-size:1.25rem}
+    .founder-copy h2,.process h2{font-size:1.75rem}
+    .founder-copy .pull{font-size:1.15rem;padding-left:16px;margin:22px 0}
+    .badges{gap:20px}
+    .step{gap:16px}
+    .step .nrm{width:42px;height:42px;font-size:1.2rem}
+    .step h4{font-size:1.15rem}
+    .testi-card{padding:30px 22px 24px}
+    .testi-card .q{font-size:1.05rem}
+    .cta h2{font-size:1.85rem}
+    .cta p{font-size:.98rem}
+    .form-card{padding:32px 22px}
+    .form-card h3{font-size:1.5rem}
+    .row2{grid-template-columns:1fr;gap:0}
+    .form-call .ph{font-size:1.6rem}
+    .foot-grid{grid-template-columns:1fr;gap:32px;padding-bottom:36px}
+    .foot-bottom{flex-direction:column;align-items:flex-start;gap:10px;font-size:.76rem}
+    footer{padding:50px 0 24px}
+  }
+</style>
+</head>
+<body>
+
+<!-- Utility bar -->
+<div class="util">
+  <div class="wrap">
+    <div class="left">
+      <span><span class="dot"></span> Available 24/7 — Free Case Review</span>
+      <span>Hablamos Español</span>
+      <span>No Fee Unless We Win</span>
+    </div>
+    <div class="right">
+      <span><span class="stars">★★★★★</span> 4.9 from 3,356 Google reviews</span>
+    </div>
+  </div>
+</div>
+
+<!-- Sticky header -->
+<header class="nav">
+  <div class="wrap nav-row">
+    <a class="logo" href="#">
+      <div class="logo-mark">A</div>
+      <div class="logo-text">
+        <span class="a">Amaro Law Firm</span>
+        <span class="b">Houston Personal Injury Attorneys</span>
+      </div>
+    </a>
+    <nav>
+      <ul>
+        <li><a href="#practice">Practice Areas</a></li>
+        <li><a href="#firm">Our Firm</a></li>
+        <li><a href="#process">How We Work</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-cta">
+      <a class="phone-pill" href="tel:+17139994674">
+        <span class="ic">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        </span>
+        <span>
+          <span class="lbl">Call 24/7</span>
+          <span class="num">(713) 999-4674</span>
+        </span>
+      </a>
+      <a class="btn btn-gold" href="#contact">Free Case Review</a>
+    </div>
+  </div>
+</header>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-text reveal">
+      <span class="eyebrow">Houston · Texas · Personal Injury Trial Lawyers</span>
+      <h1>When negligence changed your life, <em>Houston's most-reviewed injury firm fights back.</em></h1>
+      <p class="lede">Amaro Law Firm has represented injured Houstonians for decades — against insurance carriers, trucking companies, hospitals, and corporations. We work on contingency. You pay nothing unless we recover.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-gold" href="#contact">Start Your Free Case Review</a>
+        <a class="btn btn-ghost" href="tel:+17139994674">Call (713) 999-4674</a>
+      </div>
+      <div class="hero-trust">
+        <div class="t"><span class="n">4.9★</span><span class="l">Google rated · 3,356 reviews</span></div>
+        <div class="t"><span class="n">24/7</span><span class="l">Always available</span></div>
+        <div class="t"><span class="n">$0</span><span class="l">No fee unless we win</span></div>
+      </div>
+    </div>
+    <div class="hero-visual reveal">
+      <div class="hv-main">
+        <img src="assets/hero-attorney.jpg" alt="Houston personal injury attorney consulting with a client" loading="eager">
+      </div>
+      <div class="hv-frame"></div>
+      <div class="hv-badge">
+        <div class="stars">★★★★★</div>
+        <div class="big">4.9 <small>Google rating</small></div>
+        <div class="src">From 3,356 client reviews</div>
+      </div>
+      <div class="hv-floater">
+        <div class="lbl">No win, no fee</div>
+        <div class="txt">You owe nothing unless we recover for you.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Settlement / credibility strip -->
+<section class="strip">
+  <div class="wrap">
+    <div class="cell">
+      <div class="num">Decades</div>
+      <div class="lbl">Representing injured Houstonians</div>
+    </div>
+    <div class="cell">
+      <div class="num">3,356</div>
+      <div class="lbl">Five-star Google reviews</div>
+    </div>
+    <div class="cell">
+      <div class="num">24/7</div>
+      <div class="lbl">Available for new cases</div>
+    </div>
+    <div class="cell">
+      <div class="num">4.9★</div>
+      <div class="lbl">Average client rating</div>
+    </div>
+  </div>
+</section>
+
+<!-- Practice areas -->
+<section class="practice" id="practice">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">What we handle</span>
+      <h2>Serious injury cases, fully taken on.</h2>
+      <p>From the first phone call to the final resolution, our team handles every detail — investigators, medical records, expert witnesses, insurance negotiations. You focus on healing; we handle the rest.</p>
+    </div>
+    <div class="pa-grid">
+
+      <div class="pa-card reveal">
+        <div class="pa-icon"><svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17h14M6 17v-5l2-5h8l2 5v5M7 17v2M17 17v2M9 12h6M8 15h.01M16 15h.01"/></svg></div>
+        <h3>Car & Auto Accidents</h3>
+        <p>Rear-end collisions, intersection wrecks, hit-and-run, drunk drivers, uninsured motorists. We handle every conversation with the at-fault driver's insurer.</p>
+        <span class="link">Learn more</span>
+      </div>
+
+      <div class="pa-card reveal">
+        <div class="pa-icon"><svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17h2v-4H3v4zm2-4h11l3 4M11 9h6l2 4M7 17v2M19 17v2M8 13V9h3v4M14 5h-3v4"/></svg></div>
+        <h3>Truck & 18-Wheeler</h3>
+        <p>Commercial truck wrecks involve federal regulations, black-box data, and corporate insurers. We act fast to preserve evidence and protect your claim.</p>
+        <span class="link">Learn more</span>
+      </div>
+
+      <div class="pa-card reveal">
+        <div class="pa-icon"><svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 18h16M6 18l2-7h8l2 7M9 11V6a3 3 0 0 1 6 0v5M9 18v2M15 18v2"/></svg></div>
+        <h3>Slip, Trip & Fall</h3>
+        <p>Wet floors, broken stairs, unsafe parking lots, retail hazards. Property owners owe a duty of care — when they breach it, you have a right to recovery.</p>
+        <span class="link">Learn more</span>
+      </div>
+
+      <div class="pa-card reveal">
+        <div class="pa-icon"><svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v6M12 14v8M5 8h14l-1 6H6L5 8zM9 22h6M8 5l4-3 4 3"/></svg></div>
+        <h3>Workplace & Industrial</h3>
+        <p>Construction falls, oilfield incidents, refinery injuries, warehouse accidents. Texas workers' comp is complex — third-party claims often pay more.</p>
+        <span class="link">Learn more</span>
+      </div>
+
+      <div class="pa-card reveal">
+        <div class="pa-icon"><svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12l2 2 4-4M21 12c0 5-4 9-9 9s-9-4-9-9 4-9 9-9 9 4 9 9z"/></svg></div>
+        <h3>Medical Negligence</h3>
+        <p>Surgical errors, misdiagnosis, birth injuries, nursing-home neglect. These claims require deep medical expertise — and we bring it to every file.</p>
+        <span class="link">Learn more</span>
+      </div>
+
+      <div class="pa-card reveal">
+        <div class="pa-icon"><svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.5-7-11a7 7 0 0 1 14 0c0 6.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
+        <h3>Wrongful Death</h3>
+        <p>The loss of a loved one is devastating. We pursue compensation for families with discretion, compassion, and uncompromising representation.</p>
+        <span class="link">Learn more</span>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Firm section -->
+<section class="founder" id="firm">
+  <div class="wrap founder-grid">
+    <div class="founder-img reveal">
+      <img src="assets/consultation.jpg" alt="Amaro Law Firm attorney reviewing case documents in a Houston office">
+      <div class="credentials">
+        <div class="name">Amaro Law Firm</div>
+        <div class="role">Houston Personal Injury Attorneys</div>
+        <div class="bar">Licensed in the State of Texas · State Bar of Texas · Representing injured Texans for decades</div>
+      </div>
+    </div>
+    <div class="founder-copy reveal">
+      <span class="eyebrow">About our firm</span>
+      <h2>A Houston injury firm that treats your case like the only one we're handling.</h2>
+      <p>Amaro Law Firm was built on a simple principle: injured people deserve real lawyers — not assembly-line claim processing. Every file is handled with care from the first call to final resolution.</p>
+      <p>We've spent decades on the other side of the table from insurance carriers, trucking companies, and hospitals. We know how they fight, how they delay, and where they break. We use that knowledge for our clients.</p>
+      <div class="pull">"The insurance company has lawyers from day one. You should too."</div>
+      <div class="badges">
+        <div class="badge"><span class="b-num">Decades</span><span class="b-lbl">Of trial experience</span></div>
+        <div class="badge"><span class="b-num">Texas Bar</span><span class="b-lbl">Admitted &amp; in good standing</span></div>
+        <div class="badge"><span class="b-num">Bilingual</span><span class="b-lbl">English &amp; Español</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Why us / Process -->
+<section class="process" id="process">
+  <div class="wrap process-grid">
+    <div class="process-img reveal">
+      <img src="assets/office-interior.jpg" alt="Amaro Law Firm Houston office — attorneys reviewing case files">
+      <div class="quote">
+        <div class="q">"They treated my case like it was the only one they had. I never felt like a number."</div>
+        <div class="a">— Verified Google review · Houston</div>
+      </div>
+    </div>
+    <div class="reveal">
+      <span class="eyebrow">How we work</span>
+      <h2>A clear path forward — from the first call to your final resolution.</h2>
+      <p class="intro">Most injured people have never dealt with a serious claim before. We make it simple and keep you informed at every step.</p>
+      <div class="steps">
+        <div class="step">
+          <div class="nrm">1</div>
+          <div>
+            <h4>Free, confidential consultation</h4>
+            <p>Call us anytime — day, night, weekend. We listen, tell you whether you have a case, and explain what's realistic. No pressure. No obligation.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="nrm">2</div>
+          <div>
+            <h4>We investigate immediately</h4>
+            <p>Police reports, surveillance video, medical records, witness statements, accident reconstruction. Evidence disappears fast — we move faster.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="nrm">3</div>
+          <div>
+            <h4>We negotiate from strength</h4>
+            <p>Insurers offer the least they can. We prepare every case for trial, and they know it. That's how our negotiated outcomes outperform first offers.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="nrm">4</div>
+          <div>
+            <h4>You recover. We get paid only if you do.</h4>
+            <p>Pure contingency. No fee unless we win. Our interests are aligned with yours from day one — and stay that way until the end.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials -->
+<section class="testi" id="reviews">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="review-chip">
+        <span class="g">G</span>
+        <span class="stars">★★★★★</span>
+        <span class="rev"><b>4.9</b> from <b>3,356</b> Google reviews</span>
+      </div>
+      <h2>Houston families have trusted us — and so can you.</h2>
+      <p>One of the most-reviewed personal injury firms in Texas. Every case is different, but the experience our clients describe is consistent: clarity, respect, and results.</p>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card reveal">
+        <span class="stars">★★★★★</span>
+        <div class="q">After my truck accident I had no idea where to start. Amaro Law Firm walked me through everything and treated me with respect from day one.</div>
+        <div class="by"><div class="av">JT</div><div class="ny"><div class="n">Jasmine T.</div><div class="y">Houston · Truck accident</div></div></div>
+      </div>
+      <div class="testi-card reveal">
+        <span class="stars">★★★★★</span>
+        <div class="q">Honest, responsive, and aggressive when they needed to be. They returned every call, even on weekends. I'd recommend them to my own family.</div>
+        <div class="by"><div class="av">DR</div><div class="ny"><div class="n">David R.</div><div class="y">Sugar Land · Auto collision</div></div></div>
+      </div>
+      <div class="testi-card reveal">
+        <span class="stars">★★★★★</span>
+        <div class="q">I was nervous about hiring a lawyer. They explained the contingency fee clearly — no money out of my pocket. The outcome covered my medical bills and more.</div>
+        <div class="by"><div class="av">LM</div><div class="ny"><div class="n">Lucia M.</div><div class="y">Pasadena · Slip &amp; fall</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Final CTA -->
+<section class="cta" id="contact">
+  <div class="wrap cta-grid">
+    <div class="reveal">
+      <span class="eyebrow">Talk to a Houston injury lawyer today</span>
+      <h2>The call is free. <em>The advice is honest.</em> The decision is yours.</h2>
+      <p>Insurance adjusters work for the insurance company. We work for you. Tell us what happened — in under 15 minutes you'll know where you stand.</p>
+      <div class="cta-stats">
+        <div class="row">
+          <div class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+          <div><b>Free, no-pressure case review</b><span>Most calls under 15 minutes</span></div>
+        </div>
+        <div class="row">
+          <div class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s-8-7-8-13a8 8 0 1 1 16 0c0 6-8 13-8 13z"/><circle cx="12" cy="9" r="3"/></svg></div>
+          <div><b>Available 24/7 across Greater Houston</b><span>Harris, Fort Bend, Montgomery, Brazoria, Galveston counties</span></div>
+        </div>
+        <div class="row">
+          <div class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3h18v4H3zM3 11h18v4H3zM3 19h18v2H3z"/></svg></div>
+          <div><b>Statute of limitations is 2 years in Texas</b><span>Don't wait — evidence and witness memories fade quickly</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="form-card reveal">
+      <div class="ribbon">Free Case Review</div>
+      <h3>Tell us what happened.</h3>
+      <p class="sub">Confidential. No obligation. We'll respond the same day.</p>
+      <form onsubmit="event.preventDefault();this.style.display='none';document.getElementById('thanks').style.display='block';">
+        <div class="row2">
+          <div class="field"><label>First name</label><input type="text" required></div>
+          <div class="field"><label>Last name</label><input type="text" required></div>
+        </div>
+        <div class="row2">
+          <div class="field"><label>Phone</label><input type="tel" required></div>
+          <div class="field"><label>Email</label><input type="email" required></div>
+        </div>
+        <div class="field"><label>Type of accident</label>
+          <select>
+            <option>Car accident</option>
+            <option>Truck or 18-wheeler</option>
+            <option>Slip &amp; fall / premises</option>
+            <option>Workplace / industrial</option>
+            <option>Medical negligence</option>
+            <option>Wrongful death</option>
+            <option>Something else</option>
+          </select>
+        </div>
+        <div class="field"><label>Briefly describe what happened</label><textarea placeholder="Date, location, injuries — as much or as little as you want to share."></textarea></div>
+        <button class="btn btn-primary" type="submit">Request My Free Case Review →</button>
+        <p class="fine">By submitting, you agree to be contacted about your case. We never share your information.</p>
+        <div class="or">or call now</div>
+        <div class="form-call">
+          <span class="lbl">Available 24/7</span>
+          <a class="ph" href="tel:+17139994674">(713) 999-4674</a>
+        </div>
+      </form>
+      <div id="thanks" style="display:none;text-align:center;padding:20px 0">
+        <div style="font-family:'Cormorant Garamond',serif;font-size:1.8rem;color:var(--navy);font-weight:600;margin-bottom:10px">Thank you.</div>
+        <p style="color:var(--muted);font-size:.96rem;line-height:1.6">A member of our team will reach out within the hour. If your matter is urgent, please call <a href="tel:+17139994674" style="color:var(--gold);font-weight:600">(713) 999-4674</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="col">
+        <div class="foot-logo">
+          <div class="logo-mark">A</div>
+          <div class="t">Amaro Law Firm</div>
+        </div>
+        <p>Houston-based personal injury and accident attorneys. We represent injured Texans and their families against negligent drivers, corporations, and insurers — on contingency. No win, no fee.</p>
+        <p style="margin-top:14px"><a href="tel:+17139994674" style="color:var(--gold-soft);font-weight:600">(713) 999-4674</a><br>
+        <span style="color:#a9b4cd">Available 24/7 · Hablamos Español</span></p>
+      </div>
+      <div class="col">
+        <h5>Practice Areas</h5>
+        <ul>
+          <li><a href="#practice">Car accidents</a></li>
+          <li><a href="#practice">Truck &amp; 18-wheeler</a></li>
+          <li><a href="#practice">Slip &amp; fall</a></li>
+          <li><a href="#practice">Workplace injury</a></li>
+          <li><a href="#practice">Medical negligence</a></li>
+          <li><a href="#practice">Wrongful death</a></li>
+        </ul>
+      </div>
+      <div class="col">
+        <h5>Firm</h5>
+        <ul>
+          <li><a href="#firm">About our firm</a></li>
+          <li><a href="#process">How we work</a></li>
+          <li><a href="#reviews">Client reviews</a></li>
+          <li><a href="#contact">Free case review</a></li>
+          <li><a href="#">En Español</a></li>
+        </ul>
+      </div>
+      <div class="col">
+        <h5>Serving</h5>
+        <ul>
+          <li>Houston</li>
+          <li>Sugar Land</li>
+          <li>Pasadena</li>
+          <li>The Woodlands</li>
+          <li>Katy · Pearland</li>
+          <li>Harris · Fort Bend · Montgomery</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <div class="disc">© 2026 Amaro Law Firm. Licensed in the State of Texas. Prior results do not guarantee a similar outcome. This website is for informational purposes only and does not constitute legal advice or create an attorney-client relationship.</div>
+      <div>Privacy · Disclaimer · Sitemap</div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
